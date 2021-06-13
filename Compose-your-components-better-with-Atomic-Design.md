@@ -5,6 +5,7 @@ When you are building an application with a frontend framework it is advised tha
 ### What is Atomic Design?
 
 Components in a User Interface are made up of smaller components, Atomic Design provides a methodology you can follow for creating components.
+Atomic Design is an methodology for creating user interfaces created by Brad Frost.
 The basic gist of Atomic Design is to break down interfaces into fundamental building blocks and work from there. In Atomic Design there are five distinct levels you should follow:
 
 1. Atoms
@@ -112,6 +113,13 @@ Finally, pages are the final piece of a puzzle and each one will implement a spe
 
 Atomic Design is a really useful methodology to follow when working with a frontend framework. It provides a way of creating a library of components that can be used anywhere in the application to create pages. This is especially convenient when you are collaborating with different developers in a project because it brings a structured and organized workflow to making user interfaces.
 
+
+#### Sources
+
+I used the following sources to write this article:
+
+- [Atomic Design - Brad Frost](https://bradfrost.com/blog/post/atomic-web-design/)
+- [Atomic Design for Developers: Better Component Composition and Organization](https://dev.to/benjaminwfox/atomic-design-for-developers-better-component-composition-and-organization-2n3l)
 
 
 
