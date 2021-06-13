@@ -18,4 +18,22 @@ Het is naar mijn mening erg belangrijk dat als je bedrijf producten ontwikkeld d
 
 Tijdens het vak WAFS heb ik geleerd hoe doormiddel van client-side code een applicatie kan ontwikkelen die data vanuit een API gebruikt om user interfaces te creëren. Ik ben daarnaast ook voor het eerst in aanraking gekomen met het moduleren van code en wat voor voordeel dit met zich meebrengt. Mijn fundamentele skills in Javascript zijn tijdens dit vak erg gestegen.
 
-**CSS To The Rescue
+**CSS To The Rescue**
+
+Tijdens het vak CSS To The Rescue heb ik de fundamenten van CSS geleerd en heb ik daarnaast ook veel technieken in CSS geleerd die erg waardevol zijn voor het creëren van responsive webpages. Tijdens dit vak heb ik veel geleerd over Cascade en Specificity en Inheritance.
+
+**Progressive Web Apps**
+
+Tijdens het vak PWA heb ik voor een eerst een progressive web application gemaakt. Voorheen wist ik nog niet eens dat het mogelijk is om een website toch content te laten leveren als een gebruiker offline is. Nu weet ik dat je doormiddel van een manifest bijvoorbeeld web applicaties kunt ontwikkelen die een native experience kunnen bieden voor mobiele gebruikers en idee van hoe je de critical rendering path van een website kunt optimaliseren.
+
+**Browser Technologies**
+
+Tijdens Browser Technologies heb ik geleerd hoe je een website progressively enhanced en hoe je Javascript kan gebruiken om een website te verbeteren en ervoor zorgt dat de core features van een applicatie niet afhankelijk zijn van client-side Javascript.
+
+**Real-Time Web**
+
+Tijdens het vak Real-time ben ik voor het eerst in aanraking gekomen met het streamen van data uit een API en wat de drawbacks zijn van een JSON database als het gaat op het gebied van performance. Toen ik mijn applicatie aan het ontwikkelen was merkte ik dat het streamen van data niet de juiste oplossing was voor het oplossen van mijn probleem. Daarnaast merkte ik ook dat gebruik van een JSON database je erg kan limiteren in het schaalbaar maken van applicatie.
+
+**Human Centred Design**
+
+Het oplossen van het probleem die we bij dit vak kregen was naar mijn mening voor mij het moeilijkst. Tijdens het vak had ik een case gekozen die achteraf gezien best wel een complex en genuanceerd probleem is. Hierdoor merkte ik dat ik mijn tests en oplossingen te vaak in een voorzichtige manier dacht wat uiteindelijk leidde tot een oplossing die naar mijn mening beter had kunnen zijn.
