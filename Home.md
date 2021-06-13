@@ -24,7 +24,7 @@ Tijdens het vak CSS To The Rescue heb ik de fundamenten van CSS geleerd en heb i
 
 **Progressive Web Apps**
 
-Tijdens het vak PWA heb ik voor een eerst een progressive web application gemaakt. Voorheen wist ik nog niet eens dat het mogelijk is om een website toch content te laten leveren als een gebruiker offline is. Nu weet ik dat je doormiddel van een manifest bijvoorbeeld web applicaties kunt ontwikkelen die een native experience kunnen bieden voor mobiele gebruikers en idee van hoe je de critical rendering path van een website kunt optimaliseren.
+Tijdens het vak PWA heb ik voor het eerst een progressive web application gemaakt. Voorheen wist ik nog niet eens dat het mogelijk is om een website toch content te laten leveren als een gebruiker offline is. Nu weet ik dat je doormiddel van een manifest bijvoorbeeld web applicaties kunt ontwikkelen die een native experience kunnen bieden voor mobiele gebruikers en een idee van hoe je de critical rendering path van een website kunt optimaliseren.
 
 **Browser Technologies**
 
@@ -32,7 +32,7 @@ Tijdens Browser Technologies heb ik geleerd hoe je een website progressively enh
 
 **Real-Time Web**
 
-Tijdens het vak Real-time ben ik voor het eerst in aanraking gekomen met het streamen van data uit een API en wat de drawbacks zijn van een JSON database als het gaat op het gebied van performance. Toen ik mijn applicatie aan het ontwikkelen was merkte ik dat het streamen van data niet de juiste oplossing was voor het oplossen van mijn probleem. Daarnaast merkte ik ook dat gebruik van een JSON database je erg kan limiteren in het schaalbaar maken van applicatie.
+Tijdens het vak Real-time ben ik voor het eerst in aanraking gekomen met het streamen van data uit een API en wat de drawbacks zijn van een JSON database als het gaat op het gebied van performance. Toen ik mijn applicatie aan het ontwikkelen was merkte ik dat het streamen van data niet de juiste oplossing was voor mijn probleem. Daarnaast merkte ik ook dat het gebruik van een JSON database je erg kan limiteren in het schaalbaar maken van applicatie.
 
 **Human Centred Design**
 
